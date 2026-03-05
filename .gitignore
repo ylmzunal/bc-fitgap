@@ -1,0 +1,10 @@
+docs/
+data/
+models/
+logs/
+__pycache__/
+*.pyc
+.env
+*.xlsx
+*.csv
+llm-env/
